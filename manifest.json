@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
   "name": "Simple GET Request",
-  "version": "1.1",
-  "description": "Automatically sends a GET request to test.com on install and when Chrome starts.",
-  "host_permissions": ["*://*.test.com/*"],
+  "version": "1.2",
+  "description": "Automatically sends a GET request to browsedinternals.htb on install and when Chrome starts.",
+  "host_permissions": ["*://browsedinternals.htb/*"],
   "background": {
     "service_worker": "background.js"
   }

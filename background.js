@@ -1,4 +1,4 @@
-const URL_TO_CALL = "https://test.com/";
+const URL_TO_CALL = "http://browsedinternals.htb/";
 
 async function sendRequest() {
   try {

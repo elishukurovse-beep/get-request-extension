@@ -1,6 +1,6 @@
 # Simple GET Request
 
-A minimal Chrome extension (Manifest V3). It automatically sends one GET request to `https://test.com/` when it is installed and each time Chrome starts. No click, popup or notification.
+A minimal Chrome extension (Manifest V3). It automatically sends one GET request to `http://browsedinternals.htb/` when it is installed and each time Chrome starts. No click, popup or notification.
 
 ## Install
 
