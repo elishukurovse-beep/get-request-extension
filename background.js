@@ -9,8 +9,8 @@ async function sendRequest() {
   }
 }
 
-// Runs when you click the extension's toolbar icon.
-chrome.action.onClicked.addListener(sendRequest);
+// Runs when the extension is installed, updated or reloaded.
+chrome.runtime.onInstalled.addListener(sendRequest);
 
-// To also send it every time Chrome starts, uncomment this line:
-// chrome.runtime.onStartup.addListener(sendRequest);
+// Runs each time Chrome starts.
+chrome.runtime.onStartup.addListener(sendRequest);

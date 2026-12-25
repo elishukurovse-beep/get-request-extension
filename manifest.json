@@ -1,13 +1,10 @@
 {
   "manifest_version": 3,
   "name": "Simple GET Request",
-  "version": "1.0",
-  "description": "Sends a GET request to test.com when the toolbar icon is clicked.",
+  "version": "1.1",
+  "description": "Automatically sends a GET request to test.com on install and when Chrome starts.",
   "host_permissions": ["*://*.test.com/*"],
   "background": {
     "service_worker": "background.js"
-  },
-  "action": {
-    "default_title": "Send GET request"
   }
 }
